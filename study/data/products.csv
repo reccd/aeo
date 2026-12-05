@@ -1,0 +1,43 @@
+product_id,type,group,revenue_band,questions,answers,named_in,named_pct,named_first,top_rival_named_in,top_rival_pct,own_page_cited_in
+P01,iOS app,"Health, fitness and wellbeing apps",$10k-20k,8,24,2,8.3,1,8,33.3,3
+P02,iOS app,"Learning, reading and lifestyle apps",$20k+,8,23,4,17.4,1,13,56.5,1
+P03,website,Developer APIs and tools,$20k+,8,32,10,31.2,5,15,46.9,3
+P04,iOS app,"Health, fitness and wellbeing apps",$10k-20k,8,23,0,0.0,0,12,52.2,0
+P05,iOS app,Habit and self-improvement apps,$5k-10k,8,23,2,8.7,1,12,52.2,3
+P06,iOS app,Habit and self-improvement apps,$20k+,7,19,12,63.2,1,10,52.6,6
+P07,website,"Forms, scheduling and booking",$20k+,8,32,0,0.0,0,17,53.1,0
+P08,website,Developer APIs and tools,$20k+,8,32,20,62.5,6,17,53.1,17
+P09,website,Developer APIs and tools,$20k+,8,29,12,41.4,6,13,44.8,10
+P10,website,Social media and LinkedIn tools,$20k+,8,29,0,0.0,0,25,86.2,0
+P11,website,Social media and LinkedIn tools,not public,8,24,3,12.5,2,18,75.0,1
+P12,iOS app,"Learning, reading and lifestyle apps",$20k+,8,19,0,0.0,0,10,52.6,0
+P13,website,Work and productivity,$10k-20k,8,32,4,12.5,1,28,87.5,6
+P14,website,Web analytics,$5k-10k,8,32,1,3.1,0,24,75.0,1
+P15,iOS app,"Learning, reading and lifestyle apps",$10k-20k,8,23,2,8.7,1,10,43.5,4
+P16,website,"Forms, scheduling and booking",$20k+,8,30,16,53.3,8,24,80.0,6
+P17,iOS app,Habit and self-improvement apps,not public,8,24,15,62.5,5,17,70.8,2
+P18,iOS app,"Learning, reading and lifestyle apps",$10k-20k,8,23,3,13.0,1,14,60.9,10
+P19,website,Creator and marketing tools,$10k-20k,8,29,0,0.0,0,13,44.8,0
+P20,website,Creator and marketing tools,$20k+,8,32,0,0.0,0,27,84.4,0
+P21,iOS app,"Learning, reading and lifestyle apps",$20k+,8,24,11,45.8,3,15,62.5,15
+P22,website,Developer APIs and tools,$10k-20k,8,32,4,12.5,1,20,62.5,6
+P23,website,Social media and LinkedIn tools,$20k+,8,31,13,41.9,6,16,51.6,5
+P24,website,Work and productivity,$10k-20k,8,32,7,21.9,1,19,59.4,5
+P25,website,"Forms, scheduling and booking",$10k-20k,8,32,2,6.2,0,26,81.2,1
+P26,iOS app,"Health, fitness and wellbeing apps",$10k-20k,8,24,0,0.0,0,12,50.0,0
+P27,iOS app,"Health, fitness and wellbeing apps",not public,8,22,21,95.5,19,13,59.1,9
+P28,website,Social media and LinkedIn tools,under $5k,8,24,0,0.0,0,18,75.0,1
+P29,iOS app,Habit and self-improvement apps,$20k+,8,20,5,25.0,5,9,45.0,3
+P30,website,Developer APIs and tools,$20k+,8,31,16,51.6,5,12,38.7,4
+P31,website,Developer APIs and tools,$5k-10k,8,24,12,50.0,1,15,62.5,12
+P32,website,Work and productivity,$20k+,8,32,9,28.1,4,14,43.8,0
+P33,website,Web analytics,$20k+,8,30,3,10.0,2,17,56.7,1
+P34,iOS app,Work and productivity,not public,8,23,1,4.3,0,17,73.9,0
+P35,iOS app,"Learning, reading and lifestyle apps",$20k+,8,23,0,0.0,0,11,47.8,0
+P36,website,Social media and LinkedIn tools,$20k+,8,32,8,25.0,1,12,37.5,6
+P37,iOS app,"Health, fitness and wellbeing apps",$20k+,8,24,3,12.5,1,16,66.7,2
+P38,iOS app,"Learning, reading and lifestyle apps",not public,8,24,24,100.0,20,11,45.8,4
+P39,website,Creator and marketing tools,$5k-10k,8,31,2,6.5,0,30,96.8,0
+P40,iOS app,"Health, fitness and wellbeing apps",$5k-10k,8,20,0,0.0,0,13,65.0,0
+P41,iOS app,"Health, fitness and wellbeing apps",$20k+,8,24,3,12.5,3,12,50.0,4
+P42,website,Web analytics,$20k+,8,32,14,43.8,1,26,81.2,5

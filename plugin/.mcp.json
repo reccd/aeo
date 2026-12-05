@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reccd": {
+      "type": "http",
+      "url": "https://app.getreccd.app/mcp"
+    }
+  }
+}
