@@ -1,12 +1,15 @@
 {
   "name": "reccd",
-  "description": "Free AEO tools from reccd (getreccd.app): an AI visibility audit that runs on your own AI, plus the reccd connector.",
-  "owner": { "name": "reccd", "url": "https://getreccd.app" },
+  "description": "Free AEO tools from reccd (getreccd.app). They run on your own AI, with no account.",
+  "owner": {
+    "name": "reccd",
+    "url": "https://getreccd.app"
+  },
   "plugins": [
     {
       "name": "reccd",
       "source": "./plugin",
-      "description": "Free AEO audit: can AI read your site, does it recommend you, who it names instead, and the three fixes that matter most. Runs on your own AI with no account. Optional: connect reccd for real answers from ChatGPT, Gemini, Perplexity and Claude.",
+      "description": "Free AEO audit: can AI read your site, does it recommend you, who it names instead, and the 3 fixes that matter most. Runs on your own AI with web search. No account, nothing sent to reccd.",
       "license": "MIT",
       "homepage": "https://github.com/reccd/aeo"
     }

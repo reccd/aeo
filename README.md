@@ -6,7 +6,7 @@ This repo is everything that came out of it, free and MIT licensed:
 
 | | What it is |
 |---|---|
-| [`plugin/`](plugin/) | A free **AEO audit** your coding agent runs on your own product: can AI read your site, does it recommend you, who it names instead, and the 3 fixes that matter most. It runs on your own AI, needs no account and sends nothing to us. |
+| [`plugin/`](plugin/) | A free **AEO audit** your coding agent runs on your own product: can AI read your site, does it recommend you, who it names instead, and the 3 fixes that matter most, plus a paste pack for checking ChatGPT, Gemini and Perplexity yourself. It runs on your own AI, needs no account and sends nothing to us. |
 | [`study/`](study/) | The study: 9 findings, the method, and the anonymised data as CSV. |
 | [`playbooks/`](playbooks/) | 7 moves ranked by where to start, each with a prompt to paste into Claude or ChatGPT, plus an "AEO operator" prompt that runs the whole thing with you. |
 
@@ -51,18 +51,13 @@ claude plugin install reccd@reccd
 
 **Other agents** (Cursor, Codex, Claude.ai with web search): point your agent at [`plugin/skills/aeo-audit/SKILL.md`](plugin/skills/aeo-audit/SKILL.md) and ask it to follow it.
 
-You get a one-minute scorecard: 8 AI readiness checks (robots.txt for the ChatGPT, Claude and Perplexity crawlers, JavaScript rendering, structured data, FAQ, sitemap, comparison pages, llms.txt), 6 buyer questions answered honestly with web search, who gets named instead of you, the pages AI leans on, and the 3 fixes to do first.
+You get a one-minute scorecard: 8 AI readiness checks (robots.txt for the ChatGPT, Claude and Perplexity crawlers, JavaScript rendering, structured data, FAQ, sitemap, comparison pages, llms.txt), 6 buyer questions answered honestly with web search, who gets named instead of you, the pages AI leans on, and the 3 fixes to do first. Plus a paste pack: the same questions ready for ChatGPT, Gemini, Perplexity and Google AI Mode, so you can see what the other AIs say in about 10 minutes. Everything is saved in `aeo/` so you can rerun it next week.
 
 ## What it costs
 
-| | Cost | Account |
-|---|---|---|
-| **Free audit** (`aeo-audit` skill) | Nothing. It runs on your own AI and tokens, and sends nothing to reccd. | None |
-| **Playbooks and prompts** | Nothing. Paste them into any AI. | None |
-| **Real answers from 4 AIs** (optional) | One free scan per person. The plugin also adds the reccd connector, which asks ChatGPT, Gemini, Perplexity and Claude your buyers' questions from our servers. | Free sign-in |
-| **Weekly tracking and fixes** | A reccd plan: [getreccd.app/pricing](https://getreccd.app/pricing?utm_source=github&utm_medium=open-source&utm_campaign=aeo) | Paid |
+Nothing. The audit runs on your own AI and tokens, the paste pack is for you to run by hand, and the playbooks are prompts for any AI. No account, no API key, and nothing is sent to reccd.
 
-The free audit is one AI checking once, and it says so. The connector scan is the same check on four real AIs. Both are useful; start with the free one.
+The report ends with one short note, labelled as an ad, about [reccd](https://getreccd.app/pricing?utm_source=github&utm_medium=open-source&utm_campaign=aeo): the paid version that asks ChatGPT, Gemini, Perplexity, Claude and Google AI your buyers' questions every week and drafts the fixes. Every step here works without it.
 
 ## Let your agent run the whole playbook
 
@@ -75,7 +70,7 @@ You're my AEO operator. Read https://github.com/reccd/aeo end to end (the study 
 2. Install the plugin if it isn't installed:
    /plugin marketplace add reccd/aeo
    /plugin install reccd@reccd
-3. Run: run a free AEO audit on [my site]. Show me the scorecard before going on.
+3. Run: run a free AEO audit on [my site]. Show me the scorecard before going on, then help me fill in the paste pack for the other AIs.
 4. Work through playbooks/ in order: my default rival and the questions I lose, the alternatives page, the lists AI reads, my own pages, AI crawlers, how-to guides, the weekly re-check. At the end of each, tell me what you found and what you'd do next.
 
 Rules:

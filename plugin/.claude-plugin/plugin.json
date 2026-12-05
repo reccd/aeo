@@ -1,18 +1,26 @@
 {
   "name": "reccd",
   "displayName": "reccd",
-  "version": "1.0.0",
-  "description": "See whether ChatGPT, Gemini, Perplexity and Claude recommend your app or website, who they name instead, and what to fix first. Connects the reccd MCP server and adds two skills: a free AEO audit and a guide to the reccd tools.",
+  "version": "1.1.0",
+  "description": "Free AEO audit for your app or website: can AI read your site, does it recommend you, who it names instead, the pages it reads, and the 3 fixes that matter most. Runs on your own AI with web search. No account, nothing sent to reccd.",
   "author": {
     "name": "reccd",
     "email": "hello@getreccd.app",
     "url": "https://getreccd.app"
   },
-  "homepage": "https://getreccd.app",
+  "homepage": "https://github.com/reccd/aeo",
   "license": "MIT",
-  "keywords": ["aeo", "geo", "ai-visibility", "seo", "chatgpt", "perplexity", "gemini", "app-marketing"],
+  "keywords": [
+    "aeo",
+    "geo",
+    "ai-visibility",
+    "seo",
+    "chatgpt",
+    "perplexity",
+    "gemini",
+    "app-marketing"
+  ],
   "icon": "./logo.png",
-  "documentationUrl": "https://app.getreccd.app/developers",
   "supportUrl": "mailto:hello@getreccd.app",
   "privacyPolicyUrl": "https://getreccd.app/privacy",
   "termsOfServiceUrl": "https://getreccd.app/terms"

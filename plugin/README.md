@@ -1,8 +1,8 @@
-# reccd for Claude
+# reccd free AEO audit
 
-reccd shows whether ChatGPT, Gemini, Perplexity and Claude recommend your app or website, who they name instead, and which pages they read to decide. Then it ranks the fixes and writes the ones you approve.
+A free AEO (answer engine optimization) audit your coding agent runs on your own app or website: can AI read your site, does it recommend you, who it names instead, which pages it leans on, and the 3 fixes that matter most.
 
-This plugin connects Claude to the reccd MCP server and adds three skills.
+It runs on your own AI with its own web fetch and web search tools. No account, no API key, nothing sent to reccd.
 
 ## Install
 
@@ -14,33 +14,30 @@ In Claude Code:
 
 Older versions: `/plugin marketplace add reccd/aeo`, then `/plugin install reccd@reccd`.
 
-## What's inside
+Then ask: **"Run a free AEO audit on example.com"** (or your App Store link).
 
-| Part | What it does |
+## What you get
+
+Everything is saved in an `aeo/` folder, so you can rerun it next week and see what moved:
+
+| File | What it is |
 |---|---|
-| `.mcp.json` | Adds the reccd remote MCP server, `https://app.getreccd.app/mcp` (streamable HTTP). You sign in with OAuth 2.1 the first time a reccd tool runs; no API key goes in any file. |
-| `skills/get-started` | First steps: the free AI visibility scan (8 buyer questions on 4 AIs), the AI readiness check, and the three fixes to make first. |
-| `skills/reccd` | How to use the full reccd toolset on a paid plan: weekly visibility, lost questions, competitors, cited pages, keyword research, and writing and publishing articles you approve. |
-| `skills/aeo-audit` | A free AEO audit that needs no reccd account. It uses only Claude's own web fetch and web search tools and sends nothing to reccd. |
+| `aeo/report.md` | The scorecard: 8 AI readiness checks, named in N of 6 buyer questions, who AI names instead, the pages it leans on, and the 3 fixes to do first |
+| `aeo/paste-pack.md` | The same questions, ready to paste into ChatGPT, Gemini, Perplexity and Google AI Mode, with a table to log what each one says |
+| `aeo/questions.md` | The buyer questions and the answers, question by question |
+| `aeo/readiness.md` | What each readiness check found |
+| `aeo/brand.json` | Your product, category and competitors, for the next run |
 
-## Try it
-
-- "Does ChatGPT recommend my website? Scan example.com with reccd."
-- "Can AI crawlers read my site? Run the AI readiness check."
-- "Which questions am I losing in AI answers, and who wins them?"
-- "What should I fix first to get recommended?"
-- "Run a free AEO audit on my App Store app."
+The audit is one AI checking once. The paste pack is how you see what the other AIs say: in reccd's study of 1,125 answers, the engines disagreed on 1 question in 3.
 
 ## Data and network use
 
-- **reccd MCP tools** send the request you make (for example a website or App Store link, a question or an article edit) to `app.getreccd.app`, which runs on reccd's servers. reccd stores your products, scans, tracked questions and articles in your reccd account. See the privacy policy: https://getreccd.app/privacy
-- **Scans** ask ChatGPT, Gemini, Perplexity and Claude your buyers' questions from reccd's servers, through the official OpenAI, Perplexity and Anthropic APIs (Gemini answers come from Gemini itself through DataForSEO). Your Claude conversation is not sent.
-- **Nothing is written, published or sent without your approval.** Tools that cost money from your plan's allowance (writing an article, drafting a fix, re-checking a question) and the publish tool ask first.
-- **The aeo-audit skill** only fetches the public site you name (homepage, robots.txt, llms.txt, App Store page) and runs web searches through Claude's own tools.
-- The plugin runs no local scripts or hooks.
+- The skill only fetches the public site you name (homepage, robots.txt, sitemap, llms.txt, App Store page) and runs web searches, through your agent's own tools.
+- It sends nothing to reccd. The plugin has no MCP server, no hooks and no scripts.
+- The report ends with one short, labelled note about reccd, the company that made this skill. Every step works without it.
 
-## Account and pricing
+## Want it every week, on every engine?
 
-The free scan, readiness check and top fixes need only an email sign-in. Weekly tracking, fixes and publishing need a reccd plan: https://getreccd.app/pricing
+That's what [reccd](https://getreccd.app/pricing?utm_source=github&utm_medium=open-source&utm_campaign=aeo) does: your buyers' questions on ChatGPT, Gemini, Perplexity, Claude and Google AI every week, who's named instead, which pages they read, and the fixes drafted for you to approve.
 
-Support: hello@getreccd.app · Docs: https://app.getreccd.app/developers · Terms: https://getreccd.app/terms
+Support: hello@getreccd.app · Licence: MIT
