@@ -1,6 +1,6 @@
 # What reccd has seen in real AI answers
 
-Numbers from reccd's study (https://github.com/reccd/aeo/tree/main/study): 1,125 answers from ChatGPT, Claude, Gemini and Perplexity (official APIs, web search on), to 335 buyer questions about 42 bootstrapped products (19 iOS apps, 23 SaaS), collected on 4 December 2026, with 6,437 citations.
+Numbers from reccd's study (https://github.com/reccd/aeo/tree/main/study): 1,125 answers from ChatGPT, Claude, Gemini and Perplexity (web search on; official APIs, except Gemini, whose answers came from Gemini itself), to 335 buyer questions about 42 bootstrapped products (19 iOS apps, 23 SaaS), collected on 4 December 2026, with 6,437 citations.
 
 Use them to explain what the user's result means and where to look first. Always say where a number comes from ("in reccd's study of 1,125 AI answers…"), and never present them as the user's own results.
 

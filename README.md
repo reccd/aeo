@@ -1,6 +1,6 @@
 # Who AI recommends, and how to become one of them
 
-We asked ChatGPT, Claude, Gemini and Perplexity **1,125 buying questions** about **42 bootstrapped products** (19 iOS apps, 23 SaaS) and recorded who got named, in what position, and which of **6,437 pages** each AI read to decide.
+We asked ChatGPT, Claude, Gemini and Perplexity **335 buying questions** about **42 bootstrapped products** (19 iOS apps, 23 SaaS). We got **1,125 answers** and recorded who got named, in what position, and which of **6,437 pages** each AI read to decide.
 
 This repo is everything that came out of it, free and MIT licensed:
 
@@ -98,7 +98,7 @@ Ranked by where we'd spend the first week. Each one links the finding behind it.
 
 The study text and data (`study/`) are licensed CC BY 4.0: use them in your own posts, decks and client reports, with a link back. The code and skills are MIT.
 
-Cite as: *reccd, "Who AI recommends: 1,125 buying questions about 42 indie products", December 2026, https://github.com/reccd/aeo*
+Cite as: *reccd, "Who AI recommends: 1,125 AI answers about 42 indie products", December 2026, https://github.com/reccd/aeo*
 
 ## Limits, plainly
 

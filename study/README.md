@@ -1,4 +1,4 @@
-# Who AI recommends: 1,125 buying questions about 42 indie products
+# Who AI recommends: 1,125 AI answers about 42 indie products
 
 *reccd, December 2026. Data: [`data/`](data/). Method and limits: [`method.md`](method.md). Licence: CC BY 4.0.*
 
