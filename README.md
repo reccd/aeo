@@ -98,7 +98,7 @@ Ranked by where we'd spend the first week. Each one links the finding behind it.
 
 The study text and data (`study/`) are licensed CC BY 4.0: use them in your own posts, decks and client reports, with a link back. The code and skills are MIT.
 
-Cite as: *reccd, "Who AI recommends: 1,125 AI answers about 42 indie products", December 2026, https://github.com/reccd/aeo*
+Cite as: *reccd, "Who AI recommends: 1,125 AI answers about 42 indie products", December 2026, https://getreccd.app/guides/ai-recommendations-study*
 
 ## Limits, plainly
 

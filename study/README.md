@@ -1,6 +1,6 @@
 # Who AI recommends: 1,125 AI answers about 42 indie products
 
-*reccd, December 2026. Data: [`data/`](data/). Method and limits: [`method.md`](method.md). Licence: CC BY 4.0.*
+*reccd, December 2026. Data: [`data/`](data/). Method and limits: [`method.md`](method.md). Charts and summary: [getreccd.app/guides/ai-recommendations-study](https://getreccd.app/guides/ai-recommendations-study). Licence: CC BY 4.0.*
 
 People increasingly skip the search box and ask ChatGPT "what's the best habit tracker if I have ADHD?". It names four or five products. If yours isn't one of them, that buyer never hears of you: no click, no visit, nothing in your analytics.
 
